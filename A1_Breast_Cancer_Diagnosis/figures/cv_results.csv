@@ -1,0 +1,4 @@
+Model,CV ROC-AUC mean,CV ROC-AUC std
+LogReg,0.9953,0.0041
+SVM_RBF,0.9962,0.0038
+RandomForest,0.9892,0.0058
