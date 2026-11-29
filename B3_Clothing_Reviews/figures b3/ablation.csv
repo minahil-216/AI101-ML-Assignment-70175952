@@ -1,0 +1,4 @@
+Setting,Accuracy,Macro-F1,Ordinal MAE
+Structured only,0.2749,0.2061,1.5208
+Text only,0.64,0.4894,0.4386
+Combined,0.6356,0.4825,0.451
