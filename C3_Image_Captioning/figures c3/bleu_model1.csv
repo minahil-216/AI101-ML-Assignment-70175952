@@ -1,0 +1,4 @@
+Model,Decoding,BLEU-1,BLEU-2,BLEU-3,BLEU-4,Distinct words
+Model 1 (ResNet-50),greedy,0.557,0.3782,0.2476,0.1581,333
+Model 1 (ResNet-50),beam k=3,0.5871,0.3997,0.2653,0.1723,329
+Model 1 (ResNet-50),beam k=5,0.6051,0.4129,0.2767,0.1799,311
